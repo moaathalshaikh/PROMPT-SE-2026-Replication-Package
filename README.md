@@ -76,22 +76,17 @@ If you use any part of this replication package in your research, please cite:
 ## Repository Structure
 
 ```
-PROMPT_SE_2026/
-│
-├── data/                                   # Input datasets
-│   ├── quotes.csv                          # 116 quotes from Stack Exchange communities
-│   └── gold_standard.csv                   # Human-coded Gold Standard (Santana et al., 2023)
-│
-├── prompts/                                # Prompt configurations used in the study
-│   ├── P01_Zero_Shot_Closed_Coding.txt     # P01: zero-shot — category names and rules only
-│   └── P02_Multi_Shot_Closed_Coding.txt    # P02: multi-shot — 7 annotated examples per category
-│
+PROMPT-SE-2026-Replication-Package/
+├── data/
+│   ├── quotes.csv
+│   └── gold_standard.csv
+├── prompts/
+│   ├── P01_Zero_Shot_Closed_Coding.txt
+│   └── P02_Multi_Shot_Closed_Coding.txt
 ├── scripts/
-│   └── run_Multi_prompt.py                 # LLM classification script (all models, 10 runs)
-│
+│   └── run_Multi_prompt.py
 ├── Analysis/
-│   └── analysis_pipeline.py               # Full analysis: κ, Wilcoxon, stability, bias, figures
-│
+│   └── analysis_pipeline.py
 └── README.md
 ```
 
